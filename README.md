@@ -17,8 +17,8 @@ results, like the ones from [Reproducible Central](https://github.com/jvm-repo-r
 
 [OSS Rebuild](https://oss-rebuild.dev/) rebuilt [semantically equivalent :recycle:](https://github.com/jvm-repo-rebuild/reproducible-central/blob/master/doc/stabilize.md) packages:
 <!-- BEGIN GENERATED SUMMARY -->
-- 223906 :recycle: releases of 17077 [npm packages](npm.md) (JavaScript/TypeScript)
-- 678363 :recycle: releases of 38387 [PyPI packages](pypi.md) (Python)
+- 223922 :recycle: releases of 17078 [npm packages](npm.md) (JavaScript/TypeScript)
+- 678370 :recycle: releases of 38388 [PyPI packages](pypi.md) (Python)
 - 308920 :recycle: releases of 24464 [crates.io packages](cratesio.md) (Rust)
 <!-- END GENERATED SUMMARY -->
 
